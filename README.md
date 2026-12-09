@@ -11,6 +11,8 @@ This repository contains code for three independent X-CODE debarcoding workflows
 - Akoya PhenoCycler debarcoding
 - 10x Xenium debarcoding
 
+15K barcode key with long and short barcodes also provided
+
 ---
 
 ## Repository Structure
