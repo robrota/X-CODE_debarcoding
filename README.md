@@ -18,7 +18,7 @@ example_data/
 The DNA sequencing workflow enables clone identification directly from sequencing data.
 
 Workflow:
-Sequencing reads -> Barcode extraction -> Whitelist matching -> Clone assignment
+1) Sequencing reads  2) Barcode extraction 3) Whitelist matching 4) Clone assignment
 
 **Akoya PhenoCycler Workflow**
 The Akoya workflow recovers X-CODE barcodes from multiplexed imaging data.
