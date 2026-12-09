@@ -1,2 +1,107 @@
-# X-CODE_debarcoding
-Code X-CODE barcode decoding and spatial clone reconstruction
+**X-CODE**
+Analysis workflows accompanying:
+Rota, Flittner et al.** X-CODE: a dual RNA barcoding system for multi-platform clonal tracking and spatial phenotyping.
+
+This repository contains code for three independent X-CODE debarcoding workflows:
+DNA sequencing debarcoding
+Akoya PhenoCycler debarcoding
+10x Xenium debarcoding
+Repository Structure
+dnaseq/
+akoya/
+xenium/
+reference/
+example_data/
+
+**DNA Sequencing Workflow**
+The DNA sequencing workflow enables clone identification directly from sequencing data.
+
+Workflow:
+Sequencing reads -> Barcode extraction -> Whitelist matching -> Clone assignment
+
+**Akoya PhenoCycler Workflow**
+The Akoya workflow recovers X-CODE barcodes from multiplexed imaging data.
+
+Workflow:
+
+Step 0: Nuclear segmentation 
+Step 1: Subcellular spot detection
+Step 2: Debarcoding
+      ┌──────────────┐
+      │    TOP8      │
+      ├──────────────┤
+      │ Thresholding │
+      ├──────────────┤
+      │  Clustering  │
+      └──────────────┘
+Step 3: Spatial Expansion
+
+Scripts
+step_0_nuclear_segmentation.groovy
+step_1_subcellular_detection.groovy
+step_2_TOP8.py
+step_2_thresholding.R
+step_2_clustering.py
+step_3_spatial_expansion.py
+
+Xenium Workflow
+The Xenium workflow recovers X-CODE barcodes from spatial transcriptomics data.
+
+Workflow:
+Step 0: Parquet to CSV conversion
+Step 1: Pre-processing
+Step 2: Debarcoding
+      ┌──────────────┐
+      │    TOP8      │
+      ├──────────────┤
+      │ Thresholding │
+      ├──────────────┤
+      │  Clustering  │
+      └──────────────┘
+Step 3: Spatial Expansion
+
+Scripts
+step_0_parquet_to_csv.py
+step_1_preprocessing.py
+
+step_2_TOP8.py
+step_2_thresholding.R
+step_2_clustering.R
+step_3_spatial_expansion
+
+Debarcoding Methods
+Three barcode assignment strategies are implemented.
+- TOP8: Assigns barcodes based on the eight highest detected barcode signals per cell.
+- Thresholding: Assigns barcodes after binarization of barcode channel intensities using predefined thresholds.
+- Clustering: Assigns barcodes through unsupervised clustering of barcode expression profiles followed by whitelist matching.
+
+Requirements
+Python packages:
+numpy
+pandas
+scanpy
+anndata
+scikit-learn
+plotly
+matplotlib
+
+R packages:
+data.table
+ggplot2
+patchwork
+viridis
+Additional software:
+
+QuPath
+Python >= 3.10
+R >= 4.2
+Example Usage
+    
+Citation
+If you use X-CODE in your research, please cite:
+
+Rota, Flittner et al.** X-CODE: a dual RNA barcoding system for multi-platform clonal tracking and spatial phenotyping.
+
+Contact
+Roberto Rota
+The Institute of Cancer Research, London, UK
