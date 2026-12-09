@@ -36,6 +36,11 @@ The DNA sequencing workflow enables clone identification directly from sequencin
 3. Whitelist matching
 4. Clone assignment
 
+### Scripts
+
+```text
+dnaseq_debarcoding.sh
+```
 ---
 
 ## Akoya PhenoCycler Workflow
