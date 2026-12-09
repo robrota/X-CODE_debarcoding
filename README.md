@@ -18,7 +18,10 @@ example_data/
 The DNA sequencing workflow enables clone identification directly from sequencing data.
 
 Workflow:
-1) Sequencing reads  2) Barcode extraction 3) Whitelist matching 4) Clone assignment
+1) Sequencing reads
+2) Barcode extraction
+3) Whitelist matching
+4) Clone assignment
 
 **Akoya PhenoCycler Workflow**
 The Akoya workflow recovers X-CODE barcodes from multiplexed imaging data.
@@ -27,14 +30,7 @@ Workflow:
 
 Step 0: Nuclear segmentation 
 Step 1: Subcellular spot detection
-Step 2: Debarcoding
-      ┌──────────────┐
-      │    TOP8      │
-      ├──────────────┤
-      │ Thresholding │
-      ├──────────────┤
-      │  Clustering  │
-      └──────────────┘
+Step 2: Debarcoding (TOP8; Threhsolding; Clustering)
 Step 3: Spatial Expansion
 
 Scripts
@@ -51,14 +47,7 @@ The Xenium workflow recovers X-CODE barcodes from spatial transcriptomics data.
 Workflow:
 Step 0: Parquet to CSV conversion
 Step 1: Pre-processing
-Step 2: Debarcoding
-      ┌──────────────┐
-      │    TOP8      │
-      ├──────────────┤
-      │ Thresholding │
-      ├──────────────┤
-      │  Clustering  │
-      └──────────────┘
+Step 2: Debarcoding (TOP8; Threhsolding; Clustering)
 Step 3: Spatial Expansion
 
 Scripts
