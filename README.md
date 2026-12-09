@@ -24,6 +24,7 @@ Workflow:
 4) Clone assignment
 
 **Akoya PhenoCycler Workflow**
+
 The Akoya workflow recovers X-CODE barcodes from multiplexed imaging data.
 
 Workflow:
@@ -44,6 +45,7 @@ step_2_clustering.py;
 step_3_spatial_expansion.py
 
 **Xenium Workflow**
+
 The Xenium workflow recovers X-CODE barcodes from spatial transcriptomics data.
 
 Workflow:
