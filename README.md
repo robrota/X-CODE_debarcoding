@@ -43,13 +43,16 @@ step_2_thresholding.R;
 step_2_clustering.py; 
 step_3_spatial_expansion.py
 
-Xenium Workflow
+**Xenium Workflow**
 The Xenium workflow recovers X-CODE barcodes from spatial transcriptomics data.
 
 Workflow:
 Step 0: Parquet to CSV conversion
+
 Step 1: Pre-processing
+
 Step 2: Debarcoding (TOP8; Threhsolding; Clustering)
+
 Step 3: Spatial Expansion
 
 Scripts: 
