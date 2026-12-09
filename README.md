@@ -29,8 +29,11 @@ The Akoya workflow recovers X-CODE barcodes from multiplexed imaging data.
 Workflow:
 
 Step 0: Nuclear segmentation 
+
 Step 1: Subcellular spot detection
+
 Step 2: Debarcoding (TOP8; Threhsolding; Clustering)
+
 Step 3: Spatial Expansion
 
 Scripts
